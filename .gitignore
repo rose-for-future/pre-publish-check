@@ -1,0 +1,4 @@
+# 含个人隐私，绝不提交；分享 skill 时只带走 personal.txt.example
+personal.txt
+__pycache__/
+*.pyc

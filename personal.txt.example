@@ -1,0 +1,6 @@
+# 复制为 personal.txt，填上你自己的已知标识，命中即红灯。每行一个，# 后为注释。
+# ⚠ personal.txt 含你的隐私，已被 .gitignore 忽略；分享本 skill 时只会带走这个 .example 模板。
+# 示例（删掉换成你自己的）：
+# yourusername          # 系统用户名
+# 13800000000           # 手机号
+# you@example.com       # 个人邮箱
